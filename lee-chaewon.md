@@ -14,7 +14,7 @@ ICD: 1C62.3
 
 The illness narratives of the characters in the musical Rent reveal a pattern of quest and chaos narrative. Characters living with illness stand in solidarity with one another, share their suffering, and seek the meaning of life. However, the death of a friend due to HIV and AIDS shatters the future the characters had hoped for, revealing the loss and uncertainty caused by disease. In particular, <I'll Cover You (Reprise)>, sung by Colin at Angel’s funeral, recreates the melody of the original number while evoking the love and loss of the two characters. At this point, the music expands the experience of collective mourning of personal grief, revealing the bonds between characters that continue even amid losses caused by illness.
 
-<img src="./lee-chaewon.png" alt="어두운 공간에 사람들이 원형으로 둘러 앉아 있다. 가운데 조명의 빛이 사람들 사이를 연결하는 선과 파동이 되어 연대하는 사람들의 목소리를 연상시킨다." style="width:25%;" />
+<img src="./lee-chaewon.png" alt="People are sitting in a circle in a dark space. The light from the central fixture forms lines and waves that connect people, evoking the voices of those united." style="width:25%;" />
 
 # 렌트
 
@@ -22,4 +22,4 @@ The illness narratives of the characters in the musical Rent reveal a pattern of
 
 뮤지컬 《Rent》 속 인물들의 질환서사는 탐구 서사와 혼돈 서사가 교차하는 양상으로 드러난다. 질병을 안고 살아가는 인물들은 서로 연대하고 고통을 나누며 삶의 의미를 찾아간다. 그러나 친구의 HIV와 AIDS로 인한 죽음은 인물들이 기대했던 미래를 무너뜨리고, 질병이 초래한 상실과 불확실성을 보여준다. 특히 앤젤의 장례식에서 콜린이 부르는 <I'll Cover You (Reprise)>는 기존 넘버의 선율을 재현하며 두 인물의 사랑과 상실을 환기한다. 이때 음악은 개인의 슬픔을 공동체가 함께 애도하는 경험으로 확장하며 질병으로 인한 상실 속에서도 이어지는 인물들 간의 유대감을 드러낸다.
 
-<img src="./lee-chaewon.png" alt="People are sitting in a circle in a dark space. The light from the central fixture forms lines and waves that connect people, evoking the voices of those united." style="width:25%;" />
+<img src="./lee-chaewon.png" alt="어두운 공간에 사람들이 원형으로 둘러 앉아 있다. 가운데 조명의 빛이 사람들 사이를 연결하는 선과 파동이 되어 연대하는 사람들의 목소리를 연상시킨다." style="width:25%;" />
